@@ -40,7 +40,7 @@ PROVIDER = "anthropic"
 # MODEL CONFIGURATION
 # =============================================================================
 # Anthropic: claude-sonnet-5, claude-haiku-4-5, claude-opus-5
-# OpenAI:    gpt-5.4, gpt-5.4-mini, gpt-5-nano, o3
+# OpenAI:    gpt-5.4, gpt-5.4-mini, gpt-6-luna, o3
 
 # Model for executing the prompt being optimized
 EXECUTION_MODEL = "claude-sonnet-5"

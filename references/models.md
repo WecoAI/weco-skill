@@ -24,7 +24,7 @@ Use these model IDs when generating evaluation scripts. **Always use aliases** (
 | GPT-5.6 | `gpt-5.6` | Latest flagship |
 | GPT-5.4 | `gpt-5.4` | Strong flagship, cheaper |
 | GPT-5.4 Mini | `gpt-5.4-mini` | Cost-effective |
-| GPT-5 Nano | `gpt-5-nano` | Cheapest |
+| GPT-6 Luna | `gpt-6-luna` | Cheapest |
 | GPT-5 | `gpt-5` | Previous flagship |
 | GPT-5 Mini | `gpt-5-mini` | Previous cost-effective |
 | GPT-4.1 | `gpt-4.1` | Reliable, well-tested |
@@ -48,7 +48,7 @@ Use these model IDs when generating evaluation scripts. **Always use aliases** (
 |------|---------|-----|
 | Skill/prompt execution | `gpt-5.4` | Strong and reliable |
 | User simulator | `gpt-5.4-mini` | Cost-effective |
-| Input detection | `gpt-5-nano` | Cheapest, sufficient for binary classification |
+| Input detection | `gpt-6-luna` | Cheapest, sufficient for binary classification |
 | Transcript/response judge | `gpt-5.4` | Good judgment; upgrade to `o3` for high-stakes |
 
 Ask the user which provider they prefer. The evaluation templates support both — set `PROVIDER = "anthropic"` or `PROVIDER = "openai"` at the top of the evaluation script.
